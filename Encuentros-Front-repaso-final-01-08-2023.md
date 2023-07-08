@@ -1,0 +1,10 @@
+# Encuentros Front repaso final
+
+## Encuentro 1 Front 07/07/2023
+* https://youtu.be/K6HlierwjiQ
+
+## Encuentro 2 Front 08/07/2023
+### por actualización de OBS y el breve tiempo de configuración que hubo (mala mía tuve que haber chequeado que este todo en orden antes de empezar, se va aprendiendo) no se capturo la imagen por actualización, cosa que ya esta configurada para próximos repasos
+* https://youtu.be/K6HlierwjiQ
+* https://github.com/RosanaQ/RepasoFinalISPC_2A_1C.git
+
