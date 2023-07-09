@@ -3,3 +3,6 @@
 ## Encuentro 1 repaso final back 07/07/2023
 * https://youtu.be/esM5g3sBkik
 
+## Encuentro 2 repaso final back 08/07/2023
+* https://youtu.be/vpzqZB5VVSk
+
