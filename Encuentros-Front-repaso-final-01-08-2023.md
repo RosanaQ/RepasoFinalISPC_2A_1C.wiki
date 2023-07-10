@@ -8,3 +8,6 @@
 * https://youtu.be/O7jWqUBIHUY
 * https://github.com/RosanaQ/RepasoFinalISPC_2A_1C.git
 
+## Encuentro 3 Front Repaso Final 10/07/2023
+* https://youtu.be/xuyke-cuo2g
+
