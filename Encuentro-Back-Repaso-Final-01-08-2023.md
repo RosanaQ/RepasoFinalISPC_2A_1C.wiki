@@ -9,3 +9,6 @@
 ## Encuentro 3 Back repaso final 10/07/2023
 * https://youtu.be/bYtGGPOUfQc
 
+## Encuentro 4 back repaso final 11/07/2023
+* https://youtu.be/ALAdpWhhbfA
+
