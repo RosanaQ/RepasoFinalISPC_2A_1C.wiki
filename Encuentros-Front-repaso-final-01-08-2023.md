@@ -21,3 +21,6 @@
 
 ## Encuentro 6 front repaso final 13/07/2023
 * https://youtu.be/gmwaQi-7qps
+
+## Encuentro 7 Front repaso final 15/07/2023
+* https://youtu.be/cd3n5QIo10c
