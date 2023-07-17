@@ -30,3 +30,6 @@
 
 ## Encuentro 9 Front 16/07/2023 repaso final
 * https://youtu.be/Kal1cAPO5eE
+
+## Encuentro 10 Front 17/07/2023 Repaso Final
+* https://youtu.be/QBaoaVwEC3c
