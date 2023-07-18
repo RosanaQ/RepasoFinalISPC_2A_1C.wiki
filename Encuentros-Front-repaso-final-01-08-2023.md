@@ -33,3 +33,6 @@
 
 ## Encuentro 10 Front 17/07/2023 Repaso Final
 * https://youtu.be/QBaoaVwEC3c
+
+## Encuentro 11 Front repaso final 18/07/2023
+* https://youtu.be/J_JdAdOF20A
