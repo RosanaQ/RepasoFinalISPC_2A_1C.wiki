@@ -39,3 +39,6 @@
 
 ## Encuentro 12 Front Repaso Final 18/07/2023
 * https://youtu.be/x4nyr0UJIko
+
+## Encuentro 13 Repaso Final 22/07/2023
+* https://youtu.be/KpLk1gd97Wc
