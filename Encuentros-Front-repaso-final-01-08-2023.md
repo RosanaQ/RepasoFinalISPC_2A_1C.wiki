@@ -42,3 +42,6 @@
 
 ## Encuentro 13 Repaso Final 22/07/2023
 * https://youtu.be/KpLk1gd97Wc
+
+## Encuentro 14 24/07/2023 repaso final ISPC TSDAD 2A1C
+* https://youtu.be/brGu2y9daYY
