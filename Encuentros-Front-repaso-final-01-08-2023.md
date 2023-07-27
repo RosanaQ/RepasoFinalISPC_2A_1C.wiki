@@ -48,3 +48,6 @@
 
 ## Encuentro 15 repaso final 25/07/2023
 * https://youtu.be/Mc8xRyxMqnM
+
+## Encuentro 16 repaso final 27/07/2023
+* https://youtu.be/LNtoy0j9-dI
