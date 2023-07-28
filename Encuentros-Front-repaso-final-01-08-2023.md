@@ -56,4 +56,4 @@
 1. Parte 1 repaso final
 * https://youtu.be/RbeAiKUwCOs
 2. Parte 2 repaso final
-https://youtu.be/A46m4I31ouQ
+* https://youtu.be/A46m4I31ouQ
