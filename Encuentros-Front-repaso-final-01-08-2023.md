@@ -51,3 +51,9 @@
 
 ## Encuentro 16 repaso final 27/07/2023
 * https://youtu.be/LNtoy0j9-dI
+
+## Encuentro 17 27/07/2023
+1. Parte 1 repaso final
+* https://youtu.be/RbeAiKUwCOs
+2. Parte 2 repaso final
+https://youtu.be/A46m4I31ouQ
