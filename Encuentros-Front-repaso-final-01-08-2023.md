@@ -57,3 +57,6 @@
 * https://youtu.be/RbeAiKUwCOs
 2. Parte 2 repaso final
 * https://youtu.be/A46m4I31ouQ
+
+## Encuentro 18 repaso final 28/07/2023
+* https://youtu.be/HcbHWnFnKn4
